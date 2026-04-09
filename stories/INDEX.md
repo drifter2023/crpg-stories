@@ -1,38 +1,44 @@
 # CRPG Story Designs — Index
 
-Ten complete CRPG story design documents, each with setting, factions, companions, quest arcs, choice axes, endings, and expansion hooks.
+Ten complete CRPG campaign packages, each organized as a multi-file folder with premise, worldbuilding, characters, factions, plot, quests, gameplay, and reference support.
 
-| # | File | Title | Story Type |
-|---|------|-------|------------|
-| 01 | [01-classic-hero-journey.md](01-classic-hero-journey.md) | The Fraying Seals | Classic Hero Journey — epic fantasy, rising protagonist, ancient threat |
-| 02 | [02-political-intrigue.md](02-political-intrigue.md) | The Hollow Crown | Political Intrigue — noble houses, espionage, conspiracy |
-| 03 | [03-dark-fantasy-survival.md](03-dark-fantasy-survival.md) | The Tithe of Ashes | Dark Fantasy Survival — plague, sacrifice, grim moral dilemmas |
-| 04 | [04-companion-driven-story.md](04-companion-driven-story.md) | Shards of the Forgotten Self | Companion-Driven — memory fragments, loyalty, personal arcs |
-| 05 | [05-faction-war-story.md](05-faction-war-story.md) | The Hollow Throne: War of the Three Fires | Faction War — three-way conflict over a poisoned magical resource |
-| 06 | [06-mystery-investigation.md](06-mystery-investigation.md) | Testimony of Ashes | Mystery Investigation — supernatural noir, dead witnesses, layered conspiracy |
-| 07 | [07-post-apocalyptic-sci-fantasy.md](07-post-apocalyptic-sci-fantasy.md) | The Rust Liturgy | Post-Apocalyptic Sci-Fantasy — AI temples, caravan survival, relic hunting |
-| 08 | [08-villain-antihero-story.md](08-villain-antihero-story.md) | Valdric the Undying | Villain/Antihero — resurrected tyrant, corruption systems, fear reputation |
-| 09 | [09-mythic-cosmic-story.md](09-mythic-cosmic-story.md) | Moonrise Variations | Mythic/Cosmic — reality shifts, memory keepers, metaphysical choices |
-| 10 | [10-grounded-local-story.md](10-grounded-local-story.md) | The Ashvein Accord | Grounded Local — mining valley, guild exploitation, peasant uprising |
+| # | Campaign Folder | Title | Story Type |
+|---|-----------------|-------|------------|
+| 01 | [01-broken-seals-chronicle-of-the-exiled/README.md](01-broken-seals-chronicle-of-the-exiled/README.md) | The Broken Seals: Chronicle of the Exiled | Classic Hero Journey — epic fantasy, dead gods, escalating pilgrimage stakes |
+| 02 | [02-the-hollow-crown/README.md](02-the-hollow-crown/README.md) | The Hollow Crown | Political Intrigue — imperial succession, espionage, conspiracy |
+| 03 | [03-the-tithe-of-ashes/README.md](03-the-tithe-of-ashes/README.md) | The Tithe of Ashes | Dark Fantasy Survival — plague triage, sacrificial governance, civic horror |
+| 04 | [04-shards-of-the-forgotten-self/README.md](04-shards-of-the-forgotten-self/README.md) | Shards of the Forgotten Self | Companion-Driven — memory fragments, party trust, identity crisis |
+| 05 | [05-the-hollow-throne-war-of-the-three-fires/README.md](05-the-hollow-throne-war-of-the-three-fires/README.md) | The Hollow Throne: War of the Three Fires | Faction War — environmental collapse, refugee politics, magical resource conflict |
+| 06 | [06-testimony-of-ashes/README.md](06-testimony-of-ashes/README.md) | Testimony of Ashes | Mystery / Investigation — necromantic testimony, civic corruption, buried war crimes |
+| 07 | [07-the-rust-liturgy/README.md](07-the-rust-liturgy/README.md) | The Rust Liturgy | Post-Apocalyptic Sci-Fantasy — caravan survival, AI temples, relic bargains |
+| 08 | [08-valdric-the-undying/README.md](08-valdric-the-undying/README.md) | Valdric the Undying | Villain / Antihero — resurrected tyrant, fear systems, imperial aftermath |
+| 09 | [09-moonrise-variations/README.md](09-moonrise-variations/README.md) | Moonrise Variations | Mythic / Cosmic — reality rewrites, memory factions, lunar metaphysics |
+| 10 | [10-the-ashvein-accord/README.md](10-the-ashvein-accord/README.md) | The Ashvein Accord | Grounded Local — mining valley politics, labor conflict, spirits, and winter pressure |
 
-## Shared Structure
+## Shared Campaign Package Structure
 
-Every document follows the same 17-section format:
+Every story now uses the same folder-based campaign architecture:
 
-1. Title
-2. Story Type
-3. High Concept
-4. Tone and Inspirations
-5. Setting Overview
-6. Player Role
-7. Core Gameplay Pillars
-8. Main Plot Structure (3 Acts)
-9. Major Factions
-10. Companion Concepts (4 companions)
-11. Main Antagonistic Force
-12. Quest Arc Ideas (6 quest arcs)
-13. Meaningful Choice Axes (4 axes)
-14. Progression or Reputation Hooks
-15. Distinct Endings (3 endings)
-16. Why It Works as a CRPG
-17. Expansion Hooks
+- `README.md` — campaign identity, promise, and quick navigation
+- `premise.md` — title, high concept, tone, themes, and CRPG rationale
+- `world/setting.md` — present-day world state and lived-in setting logic
+- `world/history.md` — backstory and historical pressure lines
+- `world/regions.md` — major playable regions, districts, and travel stakes
+- `world/maps.md` — map logic, route structure, and spatial design notes
+- `characters/protagonist-role.md` — player role, background hooks, and fantasy
+- `characters/companions.md` — recruitable party concepts and loyalty pressure
+- `characters/antagonists.md` — central opposing figures and structural antagonism
+- `factions/overview.md` — faction goals, methods, tensions, and leverage
+- `plot/overview.md` — campaign spine and replay variables
+- `plot/act-1.md`, `plot/act-2.md`, `plot/act-3.md` — act-by-act escalation
+- `plot/endings.md` — major end states and epilogue variation logic
+- `quests/main-quests.md` — primary campaign arcs and route-defining choices
+- `quests/companion-quests.md` — companion-specific personal arcs
+- `gameplay/choice-axes.md` — core moral and political decision spectra
+- `gameplay/progression-hooks.md` — reputation, progression, scarcity, and time systems
+- `reference/glossary.md` — key terms for quick lookup
+- `reference/timeline.md` — setting chronology and campaign-phase timeline
+
+## Navigation Note
+
+Read each story through its folder `README.md` first, then drill into the supporting files for world, characters, plot, quests, and systemic detail.
